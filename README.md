@@ -6,23 +6,25 @@ and a ROS 2 Jazzy / Gazebo Harmonic backend are included.
 
 | Edition | What it adds | Exact release |
 |---|---|---|
-| Safe REDCHO Velocity | Battery-aware velocity-reference consensus and local safety QPs | [velocity-v0.1.0](https://github.com/khubaib007/safe-redcho-simulation/releases/tag/velocity-v0.1.0) |
-| Safe REDCHO Formation | A second REDCHO bank for displacement/height and formation recovery | [formation-v0.1.0](https://github.com/khubaib007/safe-redcho-simulation/releases/tag/formation-v0.1.0) |
+| Safe REDCHO Velocity | Battery-aware velocity-reference consensus and local safety QPs | [velocity-v0.1.0](https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation/releases/tag/velocity-v0.1.0) |
+| Safe REDCHO Formation | A second REDCHO bank for displacement/height and formation recovery | [formation-v0.1.0](https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation/releases/tag/formation-v0.1.0) |
 | Safe REDCHO Single Position | One position REDCHO bank with derivative outputs and native Gazebo physics | [single-position-v0.1.0](https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation/releases/tag/single-position-v0.1.0) |
-
-The repository starts private for review; authenticate with your GitHub account to clone it until public access is enabled.
 
 **This checkout is `formation-v0.1.0`.** Each release is a complete workspace. Install
 different editions into different folders and use separate terminals for their
 ROS overlays. The single-process original baseline is retained as a reference
 comparison; this edition's supported mission is distributed.
 
+## Paper simulation data
+
+Use the [single-position Gazebo release](https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation/releases/tag/single-position-v0.1.0) for the simulation reported in the paper. Its validation archive contains CSV and NPZ results from the native Gazebo run, figures, and validation reports. The [hardware flight data](https://github.com/khubaib007/Safe-Redcho-Crazyflies/releases/tag/single-position-v0.3.0) is available separately.
+
 ## Start here: numerical simulation, no ROS required
 
 On Ubuntu 24.04:
 
 ```bash
-git clone --branch formation-v0.1.0 --depth 1 https://github.com/khubaib007/safe-redcho-simulation.git safe-redcho-formation
+git clone --branch formation-v0.1.0 --depth 1 https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation.git safe-redcho-formation
 cd safe-redcho-formation
 bash scripts/setup.sh numerical
 bash scripts/verify.sh

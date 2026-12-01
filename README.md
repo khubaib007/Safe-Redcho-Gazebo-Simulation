@@ -8,6 +8,10 @@ mission, local HOCBF-QPs, geometric controller, motor allocation and native
 Gazebo physics remain in the loop. Six independent ROS controller processes
 operate in lockstep; averages used for plots are diagnostics.
 
+## Paper simulation data
+
+Use the [single-position Gazebo release](https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation/releases/tag/single-position-v0.1.0) for the simulation reported in the paper. Its validation archive contains CSV and NPZ results from the native Gazebo run, figures, and validation reports. The [hardware flight data](https://github.com/khubaib007/Safe-Redcho-Crazyflies/releases/tag/single-position-v0.3.0) is available separately.
+
 ## Start here
 
 ```bash
@@ -47,7 +51,7 @@ figures; Gazebo/RViz provide the live views. CSV/NPZ telemetry is included.
 | Formation | Dual-bank velocity and position/height consensus | [formation-v0.1.0](https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation/releases/tag/formation-v0.1.0) |
 | Single position | One position bank with derivative outputs | [single-position-v0.1.0](https://github.com/khubaib007/Safe-Redcho-Gazebo-Simulation/releases/tag/single-position-v0.1.0) |
 
-The repository remains private. Each edition has its own release snapshot;
+Each edition has its own release snapshot;
 previous tags are unchanged. The new package is separate in `src/`. Builds,
 virtual environments and generated datasets are excluded from source commits.
 
